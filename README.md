@@ -1,4 +1,4 @@
-# SOC_Transformer-Accelerator
+# Transformer-Accelerator
 簡易Transformer Model，實現硬體加速設計
 
 - 權重 : weights/trained_fp32/trained_fp32.pt
