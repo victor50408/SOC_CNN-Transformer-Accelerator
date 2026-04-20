@@ -1,5 +1,5 @@
-# SOC_CNN-Transformer-Accelerator
-簡易CNN-Transformer Model，實現硬體加速設計
+# SOC_Transformer-Accelerator
+簡易Transformer Model，實現硬體加速設計
 
 - 權重 : weights/trained_fp32/trained_fp32.pt
 - 主 Model : model.ipynb
